@@ -14,6 +14,8 @@ draft: false
 
 ## Building a Portfolio Website with an AI Assistant
 
+> **Update (December 2026):** I have since migrated `seifbassem.com` to **Google Cloud Run, Vertex AI (`gemini-3.8-flash`), and Cloud Firestore Vector Search** to bring hosting costs down to ~$1/month. You can read the full migration walkthrough, architecture comparison, and cutover lessons in [Migrating my AI portfolio website from Azure to Google Cloud Run](/blogs/posts/migrating-ai-portfolio-azure-to-gcp/).
+
 I've always noticed something in my career: my best career conversations never happened over a resume alone—they happened when I had a career deck and could show what I built, how I think, and the impact behind it.
 
 During the quiet holiday period, I wanted to work on a small side project to build something with AI or focus on my personal brand.
