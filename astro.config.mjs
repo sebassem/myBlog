@@ -47,7 +47,7 @@ function getIndexableTagSlugs() {
   }
 
   walk(root);
-  const indexable = new Set(['ai']);
+  const indexable = new Set(['ai', 'gcp', 'azure']);
   for (const [slug, count] of counts.entries()) {
     if (count >= 3) indexable.add(slug);
   }

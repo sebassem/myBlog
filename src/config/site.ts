@@ -45,8 +45,9 @@ export const SITE = {
     },
   ],
   categories: [
-    { name: 'Posts', slug: 'posts', href: '/categories/posts/', color: 'blue' as const },
     { name: 'AI', slug: 'ai', href: '/tags/ai/', color: 'yellow' as const },
+    { name: 'Google Cloud', slug: 'gcp', href: '/tags/gcp/', color: 'blue' as const },
+    { name: 'Azure', slug: 'azure', href: '/tags/azure/', color: 'blue' as const },
     { name: 'Community', slug: 'community', href: '/categories/community/', color: 'pink' as const },
   ],
 } as const;

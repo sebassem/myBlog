@@ -27,17 +27,23 @@ export async function getStaticPaths() {
 }
 
 const { slug, label, posts } = Astro.props;
-const isAiTab = slug === 'ai';
+const featuredTabTitles: Record<string, string> = {
+  ai: 'AI',
+  gcp: 'Google Cloud',
+  azure: 'Azure',
+};
+const featuredTitle = featuredTabTitles[slug];
+const isFeaturedTab = Boolean(featuredTitle);
 ---
 
 <BaseLayout
-  title={isAiTab ? 'AI' : `#${label}`}
-  description={`Articles tagged ${label} by Seif Bassem`}
-  noindex={!isAiTab && posts.length < 3}
+  title={featuredTitle ?? `#${label}`}
+  description={`Articles about ${featuredTitle ?? label} by Seif Bassem`}
+  noindex={!isFeaturedTab && posts.length < 3}
 >
   <section class="max-w-5xl mx-auto px-4 pt-12 pb-6">
     <div class="mb-8">
-      {!isAiTab && (
+      {!isFeaturedTab && (
         <a
           href="/tags/"
           class="inline-flex items-center gap-1 text-sm font-bold hover:underline decoration-2 decoration-[var(--yellow)] mb-3"
@@ -46,14 +52,15 @@ const isAiTab = slug === 'ai';
         </a>
       )}
       <h1 class="text-4xl md:text-5xl font-black tracking-tight">
-        <span class="neo-highlight"><span>{isAiTab ? 'AI' : `#${label}`}</span></span>
+        <span class="neo-highlight"><span>{featuredTitle ?? `#${label}`}</span></span>
       </h1>
       <p class="mt-2 text-base text-[var(--ink-muted)]">
-        {posts.length} {posts.length === 1 ? 'article' : 'articles'} tagged with #{label}.
+        {posts.length} {posts.length === 1 ? 'article' : 'articles'}{' '}
+        {isFeaturedTab ? `in ${featuredTitle}.` : `tagged with #${label}.`}
       </p>
     </div>
 
-    {isAiTab && <CategoryFilter activeSlug="ai" />}
+    {isFeaturedTab && <CategoryFilter activeSlug={slug} />}
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
       {posts.map((post) => (
