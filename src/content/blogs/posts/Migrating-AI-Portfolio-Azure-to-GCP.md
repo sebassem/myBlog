@@ -4,7 +4,7 @@ description: "How I migrated my Astro and FastAPI AI portfolio from Azure Contai
 images:
   - "/images/posts/ai-portfolio-gcp/banner.png"
 date: 2026-11-30 16:00:00 +0200
-tags: ["Google Cloud", "AI", "Cloud Run", "Terraform", "Gemini Platform"]
+tags: ["GCP", "AI", "Cloud Run", "Terraform", "Gemini Platform"]
 categories: ["posts"]
 draft: false
 ---
