@@ -2,11 +2,11 @@
 title: "Migrating my AI portfolio website from Azure to Google Cloud Run"
 description: "How I migrated my Astro and FastAPI AI portfolio from Azure Container Apps and Microsoft Foundry to Google Cloud Run, Gemini Platform, and Firestore Vector Search."
 images:
-  - "/images/posts/ai-portfolio-gcp/architecture.png"
-date: 2026-12-01 16:00:00 +0200
+  - "/images/posts/ai-portfolio-gcp/banner.png"
+date: 2026-11-30 16:00:00 +0200
 tags: ["Google Cloud", "AI", "Cloud Run", "Terraform", "Gemini Platform"]
 categories: ["posts"]
-draft: true
+draft: false
 ---
 
 <!--more-->
