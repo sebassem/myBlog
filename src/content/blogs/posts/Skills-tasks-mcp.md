@@ -3,7 +3,7 @@ title: "Skills over MCP, tasks, and Human Sign-Off on Google Cloud"
 description: "A hands-on walkthrough of Skills over MCP, async MCP Tasks, and Human-in-the-loop with Gemini"
 images:
   - "https://images.seifbassem.com/images/Posts/mcp-skills-tasks-gcp/banner.png"
-date: 2026-12-06 10:00:00 +0200
+date: 2026-12-07 10:00:00 +0200
 tags: ["GCP", "AI", "MCP", "Cloud Run", "Agent Registry"]
 categories: ["posts"]
 draft: false
