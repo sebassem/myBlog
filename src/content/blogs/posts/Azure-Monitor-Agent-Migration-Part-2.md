@@ -1,5 +1,6 @@
 ---
 title: "Migrating to the Azure Monitor agent - Part 2"
+description: "Part 2 of migrating to Azure Monitor Agent (AMA): step-by-step rollout, Data Collection Rule associations, validation, and legacy agent cleanup."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Monitor-Agent-Migration-Part-2/banner.png"
 date: 2022-10-16 09:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Make Time"
+description: "Book review of Make Time by Jake Knapp and John Zeratsky: practical strategies to escape busyness, focus on daily highlights, and boost productivity."
 images:
   - "https://images.seifbassem.com/images/Books/Book-Make-time.jpg"
 date: 2020-07-01 17:08:42 +0200

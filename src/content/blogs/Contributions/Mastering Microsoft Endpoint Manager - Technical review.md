@@ -1,5 +1,6 @@
 ---
 title: "Mastering Microsoft Endpoint Manager - Technical review"
+description: "Technical review of Mastering Microsoft Endpoint Manager: a comprehensive guide to modern workplace management, Intune, and endpoint security."
 images:
   - "https://m.media-amazon.com/images/I/614wwVqng-L._AC_UF1000,1000_QL80_.jpg"
 date: 2021-10-10 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Re-usable Bicep modules using Azure Container Registry"
+description: "Publish, version, and share reusable Azure Bicep Infrastructure as Code modules across teams using a private Azure Container Registry (ACR)."
 images:
   - "https://images.seifbassem.com/images/Posts/Bicep-Azure-Container-Registry/banner.png"
 date: 2021-11-01 17:08:42 +0200

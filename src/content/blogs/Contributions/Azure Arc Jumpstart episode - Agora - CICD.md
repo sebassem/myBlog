@@ -1,5 +1,6 @@
 ---
 title: "Jumpstart Agora - Streamlining the Software Delivery Process using CI/CD"
+description: "Watch this Azure Arc Jumpstart Agora episode covering end-to-end cloud-to-edge industry scenarios and streamlining software delivery using CI/CD."
 images:
   - "https://images.seifbassem.com/images/Contributions/Jumpstart-Agora-CICD/banner.jpg"
 date: 2023-09-01 17:08:42 +0200

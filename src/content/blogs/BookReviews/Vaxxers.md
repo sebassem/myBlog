@@ -1,5 +1,6 @@
 ---
 title: "Vaxxers"
+description: "Book review of Vaxxers by Sarah Gilbert and Catherine Green: the inside story of the Oxford AstraZeneca vaccine and lessons for future pandemics."
 images:
   - "https://images.seifbassem.com/images/Books/Book-Vaxxers.png"
 date: 2021-09-18 17:08:42 +0200

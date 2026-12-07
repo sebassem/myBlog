@@ -1,5 +1,6 @@
 ---
 title: "Am I being attacked?!"
+description: "Discover how Microsoft Sentinel threat intelligence and investigation tools help security teams detect active attacks and analyze adversary methods."
 images:
   - "https://images.seifbassem.com/images/Posts/Am-I-Being-Attacked/banner.png"
 date: 2022-07-27 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Azure Naming Tool"
+description: "Standardize and enforce Cloud Adoption Framework resource naming conventions across your Azure organization using the open-source Azure Naming Tool."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Naming-Tool/banner.png"
 date: 2022-08-06 17:08:42 +0200

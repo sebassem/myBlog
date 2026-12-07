@@ -1,5 +1,6 @@
 ---
 title: "Project servers to Azure from virtually anywhere!!"
+description: "Introduction to Azure Arc-enabled servers: project on-premises and multi-cloud machines into Azure for unified governance, monitoring, and security."
 images:
   - "https://images.seifbassem.com/images/Unboxing/Azure-Arc/banner.jpg"
 date: 2021-05-18 17:08:42 +0200

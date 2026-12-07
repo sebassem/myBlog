@@ -1,5 +1,6 @@
 ---
 title: "Build your own custom copilot for Azure!!"
+description: "Build a custom AI copilot for Azure using OpenAI LLMs and prompt engineering to query, troubleshoot, and automate your cloud environment."
 images:
   - "https://images.seifbassem.com/images/Posts/custom-Azure-copilot/banner.png"
 date: 2024-01-20 17:08:42 +0200

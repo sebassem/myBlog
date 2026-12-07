@@ -1,5 +1,6 @@
 ---
 title: "Extended Security Updates via Azure Arc - Everything you need to know"
+description: "Everything you need to know about deploying, licensing, and managing Windows Server 2012 Extended Security Updates (ESUs) through Azure Arc."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-ESUs/banner.png"
 date: 2023-10-01 17:08:42 +0200

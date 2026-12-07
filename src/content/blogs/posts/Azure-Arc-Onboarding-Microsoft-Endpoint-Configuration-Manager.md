@@ -1,5 +1,6 @@
 ---
 title: "Azure Arc Onboarding using Endpoint Configuration Manager"
+description: "Step-by-step guide to onboarding hybrid Windows and Linux servers to Azure Arc at scale using Microsoft Endpoint Configuration Manager (SCCM)."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-MECM/banner.png"
 date: 2021-11-27 17:08:42 +0200

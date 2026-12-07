@@ -1,5 +1,6 @@
 ---
 title: "Continuous deployment using GitOps and Flux V2"
+description: "Implement continuous deployment to AKS and Azure Arc-enabled Kubernetes clusters using GitOps, Flux v2, and automated Flux notifications."
 images:
   - "https://images.seifbassem.com/images/Posts/GitOps-Fluxv2/banner.png"
 date: 2023-09-05 17:08:42 +0200

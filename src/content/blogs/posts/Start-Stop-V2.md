@@ -1,5 +1,6 @@
 ---
 title: "Automatic start/stop of virtual machines to save cost - V2"
+description: "Cut unnecessary Azure compute spend by automating VM start and stop schedules across subscriptions using the Start/Stop VMs v2 solution."
 images:
   - "https://images.seifbassem.com/images/Posts/Start-Stop-V2/banner.png"
 date: 2021-09-24 17:08:42 +0200

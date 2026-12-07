@@ -1,5 +1,6 @@
 ---
 title: "Improving your security posture with Governance Rules"
+description: "Improve your Azure security posture at scale by automating remediation ownership, SLAs, and escalation with Microsoft Defender for Cloud Governance Rules."
 images:
   - "https://images.seifbassem.com/images/Posts/MDFC-Governance-Rules/banner.png"
 date: 2022-06-20 17:08:42 +0200

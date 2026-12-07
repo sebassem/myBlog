@@ -1,5 +1,6 @@
 ---
 title: "Automate non-Azure servers with Azure Arc-enabled servers"
+description: "Automate configuration, patching, and operational tasks on hybrid and multi-cloud machines using Azure Automation with Azure Arc-enabled servers."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-Automation/banner.png"
 date: 2021-10-04 17:08:42 +0200
