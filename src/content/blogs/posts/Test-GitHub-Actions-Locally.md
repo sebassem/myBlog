@@ -1,5 +1,6 @@
 ---
 title: "Test your GitHub actions locally on your dev machine"
+description: "Speed up CI/CD development by running and debugging GitHub Actions workflows locally on your dev machine using the open-source act CLI tool."
 images:
   - "https://images.seifbassem.com/images/Posts/Test-github-actions-locally/banner.png"
 date: 2023-10-31 17:08:42 +0200

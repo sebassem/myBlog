@@ -1,5 +1,6 @@
 ---
 title: "Azure Migrate - Modernize your applications during migration"
+description: "Modernize legacy workloads during cloud migration using Azure Migrate to containerize apps onto AKS and Azure App Service with minimal friction."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Migrate-Modernize/banner.jpg"
 date: 2021-07-28 17:08:42 +0200

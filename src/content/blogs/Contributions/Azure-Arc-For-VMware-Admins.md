@@ -1,5 +1,6 @@
 ---
 title: "Azure Arc for VMware Admins"
+description: "Learn how Azure Arc helps VMware administrators unify governance, security, and operations across on-premises vSphere, edge, and multi-cloud estates."
 images:
   - "https://images.seifbassem.com/images/Contributions/Azure-Arc-VMware/vmware_banner.png"
 date: 2022-05-24 17:08:42 +0200

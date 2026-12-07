@@ -1,5 +1,6 @@
 ---
 title: "Deploying an ARM template using Azure Monitor Workbooks"
+description: "Trigger interactive ARM template deployments directly from Azure Monitor Workbooks to turn operational dashboards into actionable remediation tools."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Monitor-Workbooks-ARM/banner.png"
 date: 2021-10-24 17:08:42 +0200

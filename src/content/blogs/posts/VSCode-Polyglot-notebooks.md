@@ -1,5 +1,6 @@
 ---
 title: "Build PowerShell notebooks using VScode and Polyglot"
+description: "Build interactive PowerShell and Azure management notebooks in VS Code using Polyglot Notebooks combining runnable code, docs, and visualizations."
 images:
   - "https://images.seifbassem.com/images/Posts/VsCode-Polyglot-notebooks/banner.png"
 date: 2023-11-25 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Continuous delivery to Azure using Bicep and GitHub actions"
+description: "Automate continuous delivery of Azure infrastructure by pairing declarative Azure Bicep templates with GitHub Actions CI/CD pipelines."
 images:
   - "https://images.seifbassem.com/images/Posts/Bicep-and-GitHub-Actions/banner.jpg"
 date: 2021-07-07 17:08:42 +0200

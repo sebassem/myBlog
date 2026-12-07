@@ -1,5 +1,6 @@
 ---
 title: "AI Enrichment with Google Cloud Storage"
+description: "Use Google Cloud Storage Object Enrichments with Gemini Platform to automatically classify, extract metadata, and enrich bucket objects declaratively."
 images:
   - "https://images.seifbassem.com/images/Posts/gcs-ai-enrichment/banner.png"
 date: 2026-11-24 17:08:42 +0200

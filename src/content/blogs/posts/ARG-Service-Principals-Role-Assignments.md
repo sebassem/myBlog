@@ -1,5 +1,6 @@
 ---
 title: "Find service principals with privileged roles"
+description: "Use Azure Resource Graph queries to audit Azure AD service principals with privileged RBAC role assignments and strengthen cloud identity governance."
 images:
   - "https://images.seifbassem.com/images/Posts/ARG-Privileged-ServicePrincipals/banner.png"
 date: 2023-05-01 17:08:42 +0200

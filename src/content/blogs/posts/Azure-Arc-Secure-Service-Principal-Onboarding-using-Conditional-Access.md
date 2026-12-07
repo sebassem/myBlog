@@ -1,5 +1,6 @@
 ---
 title: "Secure Azure Arc servers onboarding using Conditional Access"
+description: "Harden Azure Arc-enabled server onboarding by restricting short-lived onboarding service principals with Azure AD Conditional Access policies."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-servers-Conditional-Access/Banner.png"
 date: 2022-01-04 17:08:42 +0200

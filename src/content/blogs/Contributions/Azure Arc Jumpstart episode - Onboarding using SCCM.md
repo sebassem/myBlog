@@ -1,5 +1,6 @@
 ---
 title: "Azure Arc Jumpstart episode - Onboarding using SCCM"
+description: "Watch this Azure Arc Jumpstart Lightning episode with live demos on onboarding hybrid servers to Azure Arc at scale using Configuration Manager."
 images:
   - "https://i3.ytimg.com/vi/bj7_phzzMS0/maxresdefault.jpg"
 date: 2022-03-30 17:08:42 +0200

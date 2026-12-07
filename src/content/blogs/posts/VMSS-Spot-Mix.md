@@ -1,5 +1,6 @@
 ---
 title: "Optimize cost with Virtual Machine Scale Set Spot Mix"
+description: "Optimize Azure compute costs without sacrificing availability by combining standard and Spot VMs using Virtual Machine Scale Sets (VMSS) Spot Mix."
 images:
   - "https://images.seifbassem.com/images/Posts/VMSS-Spot-Mix/banner.png"
 date: 2023-03-13 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Level Up your workflows with GitHub Copilot’s custom chat modes"
+description: "Supercharge your cloud and IaC workflows with GitHub Copilot Custom Chat Modes tailored for Bicep, Azure security reviews, and architecture tasks."
 images:
   - "https://images.seifbassem.com/images/Posts/Github-Copilot-Custom-Chat-Modes/banner.png"
 date: 2025-08-09 17:08:42 +0200

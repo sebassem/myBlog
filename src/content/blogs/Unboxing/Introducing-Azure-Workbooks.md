@@ -1,5 +1,6 @@
 ---
 title: "Azure Monitor workbooks - Your interactive monitoring canvas"
+description: "Introduction to Azure Monitor Workbooks: build interactive, customizable visual dashboards by combining logs, metrics, and Azure Resource Graph data."
 images:
   - "https://images.seifbassem.com/images/Unboxing/Azure-Workbooks/banner.jpg"
 date: 2021-07-14 17:08:42 +0200

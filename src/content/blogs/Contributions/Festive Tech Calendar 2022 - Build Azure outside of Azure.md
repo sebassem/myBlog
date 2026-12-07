@@ -1,5 +1,6 @@
 ---
 title: "Festive Tech Calendar 2022 - Build Azure outside of Azure"
+description: "Watch my Festive Tech Calendar 2022 session on Azure Arc, explaining how to extend Azure governance, security, and services to hybrid infrastructure."
 images:
   - "https://images.seifbassem.com/images/Contributions/Festive-tech-calendar-2022/banner.png"
 date: 2023-01-14 17:08:42 +0200

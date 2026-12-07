@@ -1,5 +1,6 @@
 ---
 title: "Deploy Azure App Services anywhere using Azure Arc"
+description: "Deploy and run Azure App Services on-premises, at the edge, or on other clouds using Azure Arc-enabled Kubernetes to meet data residency needs."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-Enabled-App-Services/banner.png"
 date: 2021-08-19 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Make your GitHub profile stand-out!"
+description: "Practical tips and dynamic widgets to build a standout GitHub profile README that showcases your projects, skills, and technical writing."
 images:
   - "https://images.seifbassem.com/images/Posts/GitHub-Profile-Readme/banner.png"
 date: 2022-05-30 17:08:42 +0200

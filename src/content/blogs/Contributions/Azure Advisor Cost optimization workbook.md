@@ -1,5 +1,6 @@
 ---
 title: "Azure Advisor Cost Optimization workbook"
+description: "Use the Azure Advisor Cost Optimization workbook to identify idle resources, right-size workloads, and maximize cloud ROI across Azure subscriptions."
 images:
   - "https://images.seifbassem.com/images/Contributions/Advisor-Cost-Optimization-Workbook/banner.png"
 date: 2023-08-16 17:08:42 +0200

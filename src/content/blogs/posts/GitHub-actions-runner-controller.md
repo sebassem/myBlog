@@ -1,5 +1,6 @@
 ---
 title: "Run GitHub Actions on your Kubernetes cluster"
+description: "Deploy scalable, self-hosted GitHub Actions runners directly on your Kubernetes or AKS cluster using Actions Runner Controller (ARC)."
 images:
   - "https://images.seifbassem.com/images/Posts/GitHub-actions-runner-k8s/banner.png"
 date: 2023-05-28 17:08:42 +0200

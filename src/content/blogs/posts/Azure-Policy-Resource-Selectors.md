@@ -1,5 +1,6 @@
 ---
 title: "Azure Policy gradual rollout with resource selectors"
+description: "Roll out Azure Policy assignments safely and gradually by targeting specific resource locations, types, or regions using Azure Policy resource selectors."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Policy-Resource-Selectors/banner.png"
 date: 2023-02-04 13:00:42 +0200

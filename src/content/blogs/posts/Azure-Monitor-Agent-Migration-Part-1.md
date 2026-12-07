@@ -1,5 +1,6 @@
 ---
 title: "Migrating to the Azure Monitor agent - Part 1"
+description: "Part 1 of migrating from the legacy Log Analytics agent to Azure Monitor Agent (AMA): architecture changes, Data Collection Rules, and planning."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Monitor-Agent-Migration/banner.png"
 date: 2022-08-28 09:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Azure, Microsoft Graph and Endpoint Analytics for better Windows 10 user experience"
+description: "Combine Azure Automation, Microsoft Graph, and Endpoint Analytics to proactively detect and remediate Windows 10 user experience issues at scale."
 images:
   - "https://images.seifbassem.com/images/Posts/AzureAutomation-and-EndpointAnalytics/banner.jpg"
 date: 2020-08-13 17:08:42 +0200

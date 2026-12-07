@@ -1,5 +1,6 @@
 ---
 title: "Tips - Bicep conditional modules"
+description: "Practical troubleshooting tip for fixing Azure Bicep conditional module output reference errors when modules depend on deployment conditions."
 images:
   - "https://images.seifbassem.com/images/Posts/Bicep-conditional-modules/banner.png"
 date: 2023-09-18 17:08:42 +0200

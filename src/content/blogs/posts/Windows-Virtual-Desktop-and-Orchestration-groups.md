@@ -1,5 +1,6 @@
 ---
 title: "Experimenting with Windows Virtual Desktop and Orchestration groups"
+description: "Automate Windows Virtual Desktop (AVD) session host drain mode and OS patching using Azure Functions and Configuration Manager Orchestration Groups."
 images:
   - "https://images.seifbassem.com/images/Posts/AVD-Orchestration-Groups/banner.jpeg"
 date: 2020-09-10 17:08:42 +0200
