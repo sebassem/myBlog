@@ -34,6 +34,25 @@ jobs:
       - name: Build Astro site & Pagefind index
         run: npm run build
 
+      - name: Verify built output & SEO artifacts
+        run: |
+          test -s dist/index.html
+          test -s dist/sitemap-index.xml
+          test -s dist/llms.txt
+          node -e '
+            const fs = require("fs");
+            const posts = JSON.parse(fs.readFileSync("dist/posts.json", "utf8"));
+            if (!Array.isArray(posts) || posts.length === 0) {
+              throw new Error("dist/posts.json is empty or invalid");
+            }
+            console.log(`PASS: dist/posts.json has ${posts.length} posts`);
+          '
+          if grep -qE '/search/|/contact/|/404/' dist/sitemap-0.xml; then
+            echo "::error::Found excluded utility URLs in dist/sitemap-0.xml"
+            exit 1
+          fi
+          echo "All build & SEO checks passed."
+
       - name: Deploy to Azure Static Web Apps
         id: builddeploy
         uses: Azure/static-web-apps-deploy@v1
@@ -45,6 +64,39 @@ jobs:
           api_location: ""
           output_location: ""
           skip_app_build: true
+
+  post_deploy_smoke_test:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build_and_deploy_job
+    runs-on: ubuntu-latest
+    name: Post-Deploy Live Smoke Test (blog.seifbassem.com)
+    steps:
+      - name: Verify live blog homepage, posts.json, and sitemap
+        run: |
+          check_url() {
+            local url="$1"
+            local expected="$2"
+            for attempt in 1 2 3 4 5; do
+              body=$(curl -sfL --max-time 20 "$url" || true)
+              if echo "$body" | grep -qi "$expected"; then
+                echo "PASS: $url (matched '$expected')"
+                return 0
+              fi
+              echo "Attempt $attempt failed for $url, retrying in 5s..."
+              sleep 5
+            done
+            echo "::error::Post-deploy smoke test failed for $url"
+            return 1
+          }
+
+          check_url "https://blog.seifbassem.com/" "Seif Bassem"
+          check_url "https://blog.seifbassem.com/sitemap-index.xml" "<sitemapindex"
+          curl -sfL --max-time 20 "https://blog.seifbassem.com/posts.json" | node -e '
+            const fs = require("fs");
+            const data = JSON.parse(fs.readFileSync(0, "utf8"));
+            if (!Array.isArray(data) || data.length === 0) process.exit(1);
+            console.log(`PASS: live /posts.json returned ${data.length} posts`);
+          '
 
   close_pull_request_job:
     if: github.event_name == 'pull_request' && github.event.action == 'closed'
