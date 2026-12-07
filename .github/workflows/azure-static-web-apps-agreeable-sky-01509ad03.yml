@@ -47,8 +47,8 @@ jobs:
             }
             console.log(`PASS: dist/posts.json has ${posts.length} posts`);
           '
-          if grep -qE '/tags/|/page/|/categories/' dist/sitemap-0.xml; then
-            echo "::error::Found noindex archive URLs in dist/sitemap-0.xml"
+          if grep -qE '/search/|/contact/|/404/' dist/sitemap-0.xml; then
+            echo "::error::Found excluded utility URLs in dist/sitemap-0.xml"
             exit 1
           fi
           echo "All build & SEO checks passed."
