@@ -1,5 +1,6 @@
 ---
 title: "Microsoft Learn Module - Visualize data using Azure Worbooks"
+description: "Explore my Microsoft Learn module on Azure Monitor Workbooks to build interactive visual reports and operational dashboards across Azure data sources."
 images:
   - "https://images.seifbassem.com/images/Contributions/MS-Learn-Workbooks/banner.png"
 date: 2023-01-22 17:08:42 +0200

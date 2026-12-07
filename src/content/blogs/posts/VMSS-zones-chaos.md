@@ -1,5 +1,6 @@
 ---
 title: "Crash test the resiliency of your zone-redundant solution!"
+description: "Validate high availability and zone-redundant Azure VMSS resiliency by running controlled fault-injection experiments with Azure Chaos Studio."
 images:
   - "https://images.seifbassem.com/images/Posts/vmss-zones-chaos-studio/banner.png"
 date: 2024-02-06 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Welsh Azure User Group - March 2023"
+description: "Watch my Welsh Azure User Group 2023 talk on Building Azure Outside of Azure, covering Azure Arc architecture, hybrid use cases, and live demos."
 images:
   - "https://images.seifbassem.com/images/Contributions/Welsh-Azure-User-Group-March/banner.png"
 date: 2023-03-22 17:08:42 +0200

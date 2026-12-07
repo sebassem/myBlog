@@ -1,5 +1,6 @@
 ---
 title: "The ultimate guide to the new Azure Monitor Agent"
+description: "Comprehensive guide to the Azure Monitor Agent (AMA), Data Collection Rules (DCRs), and unified log and metric monitoring for Azure and Arc VMs."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Monitor-Agent/banner.png"
 date: 2021-08-30 17:08:42 +0200

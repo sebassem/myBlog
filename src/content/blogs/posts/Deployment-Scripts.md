@@ -1,5 +1,6 @@
 ---
 title: "Do more with your Bicep code by using Deployment Scripts"
+description: "Extend Azure Bicep and ARM templates beyond control-plane operations by running custom PowerShell or CLI logic using Azure Deployment Scripts."
 images:
   - "https://images.seifbassem.com/images/Posts/Deployment-Scripts/banner.png"
 date: 2023-10-22 17:08:42 +0200

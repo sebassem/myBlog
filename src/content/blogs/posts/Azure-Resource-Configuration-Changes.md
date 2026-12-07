@@ -1,5 +1,6 @@
 ---
 title: "Discover configuration changes across your Azure Environment"
+description: "Track and visualize configuration changes across your Azure subscriptions at scale using Azure Resource Graph change tracking and Monitor Workbooks."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Resource-Configuration-changes/banner.png"
 date: 2022-02-28 17:08:42 +0200

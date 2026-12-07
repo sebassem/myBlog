@@ -1,5 +1,6 @@
 ---
 title: "Building and hosting this blog using Azure Static Web Apps"
+description: "How I built and hosted a fast, free technical blog using Hugo, GitHub Actions, and Azure Static Web Apps with automated CI/CD deployments."
 images:
   - "https://images.seifbassem.com/images/Posts/Blog-Azure-Static-Web-Apps/banner.jpg"
 date: 2021-06-27 17:08:42 +0200

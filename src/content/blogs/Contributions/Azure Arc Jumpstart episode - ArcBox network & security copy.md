@@ -1,5 +1,6 @@
 ---
 title: "Azure Arc Jumpstart - ArcBox for DataOps announcement"
+description: "Watch this Azure Arc Jumpstart Lightning episode introducing ArcBox for DataOps, a turnkey sandbox for Azure Arc-enabled SQL Managed Instance."
 images:
   - "https://images.seifbassem.com/images/Posts/ArcBox-for-DataOps-Announcement/banner.jpg"
 date: 2022-10-16 17:08:42 +0200

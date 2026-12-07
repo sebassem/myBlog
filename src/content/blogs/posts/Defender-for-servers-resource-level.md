@@ -1,5 +1,6 @@
 ---
 title: "Manage Defender for servers plans on a machine level!!"
+description: "Configure Microsoft Defender for Servers plans at the individual Azure VM or Arc-enabled machine level for granular security and cost control."
 images:
   - "https://images.seifbassem.com/images/Posts/Defender-for-servers-resource-level/banner.png"
 date: 2024-01-09 17:08:42 +0200

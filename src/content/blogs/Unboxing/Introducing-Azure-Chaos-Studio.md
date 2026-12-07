@@ -1,5 +1,6 @@
 ---
 title: "Azure Chaos Studio - Wreak Chaos in your Azure environment"
+description: "Introduction to Azure Chaos Studio: practice chaos engineering by injecting controlled faults to test and harden production resiliency on Azure."
 images:
   - "https://images.seifbassem.com/images/Unboxing/Azure-Chaos-Studio/banner.png"
 date: 2022-02-12 17:08:42 +0200

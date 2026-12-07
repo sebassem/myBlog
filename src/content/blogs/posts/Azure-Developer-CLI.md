@@ -1,5 +1,6 @@
 ---
 title: "Customize your Bicep deployments using azd"
+description: "Learn how to customize and streamline Azure Bicep infrastructure deployments and application workflows using the Azure Developer CLI (azd)."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-developer-cli/banner.png"
 date: 2023-07-25 17:08:42 +0200

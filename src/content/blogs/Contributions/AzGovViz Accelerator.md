@@ -1,5 +1,6 @@
 ---
 title: "Azure Governance Visualizer Accelerator"
+description: "Learn how the Azure Governance Visualizer (AzGovViz) Accelerator helps audit management groups, policies, RBAC, and governance posture at scale."
 images:
   - "https://images.seifbassem.com/images/Contributions/AzGovViz-Accelerator/banner.png"
 date: 2023-07-20 17:08:42 +0200

@@ -1,5 +1,6 @@
 ---
 title: "Continuously deploy your infrastructure via Bicep and azd"
+description: "Automate Azure Bicep infrastructure deployments and generate GitHub Actions CI/CD pipelines in minutes using the Azure Developer CLI (azd)."
 images:
   - "https://images.seifbassem.com/images/Posts/Bicep-continous-deployment-azd/banner.png"
 date: 2024-02-27 17:08:42 +0200

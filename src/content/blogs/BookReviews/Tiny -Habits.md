@@ -1,5 +1,6 @@
 ---
 title: "Tiny Habits"
+description: "Book review of Tiny Habits by B.J. Fogg: a practical, structured behavior design framework for building lasting habits and breaking unhelpful routines."
 images:
   - "https://images.seifbassem.com/images/Books/Book-Tiny-Habits.jpg"
 date: 2021-07-29 17:08:42 +0200

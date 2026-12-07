@@ -1,5 +1,6 @@
 ---
 title: "Creating more re-usable bicep code using user-defined types"
+description: "Write cleaner, strongly typed, and more reusable Azure Bicep Infrastructure as Code templates by defining custom complex structures with user-defined types."
 images:
   - "https://images.seifbassem.com/images/Posts/Bicep-user-defined-types/banner.png"
 date: 2023-09-26 17:08:42 +0200

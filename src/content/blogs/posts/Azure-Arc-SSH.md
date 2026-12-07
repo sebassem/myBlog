@@ -1,5 +1,6 @@
 ---
 title: "SSH into your Azure Arc-enabled servers from anywhere"
+description: "Connect securely via SSH to Windows and Linux Azure Arc-enabled servers from anywhere without opening inbound firewall ports or using public IPs."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-Arc-SSH/banner.png"
 date: 2022-06-12 17:08:42 +0200

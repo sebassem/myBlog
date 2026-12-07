@@ -1,5 +1,6 @@
 ---
 title: "Estimate your Infrastructure-as-code costs before deploying"
+description: "Shift cloud FinOps left by using Infracost to estimate Terraform Infrastructure as Code costs across Azure, AWS, and GCP before deploying."
 images:
   - "https://images.seifbassem.com/images/Posts/Iaac-Cost-Infracost/banner.png"
 date: 2022-07-03 17:08:42 +0200

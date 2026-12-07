@@ -1,5 +1,6 @@
 ---
 title: "Adding a user interface to your ARM templates"
+description: "Improve Azure Portal deployment usability by adding a custom createUiDefinition user interface with validation and conditional logic to ARM templates."
 images:
   - "https://images.seifbassem.com/images/Posts/Azure-ARM-UI/banner.png"
 date: 2022-03-27 17:08:42 +0200

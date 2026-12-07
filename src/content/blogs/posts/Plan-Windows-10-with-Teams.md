@@ -1,5 +1,6 @@
 ---
 title: "Planning a new Windows 10 build with Microsoft Teams"
+description: "Organize and coordinate enterprise Windows 10 OS build rollouts efficiently using Microsoft Teams channels, Planner, and integrated collaboration tools."
 images:
   - "https://images.seifbassem.com/images/Posts/Plan-Windows-10-Teams/banner.png"
 date: 2020-11-27 17:08:42 +0200

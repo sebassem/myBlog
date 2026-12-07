@@ -1,5 +1,6 @@
 ---
 title: "Azure Bicep - next gen Infrastructure as code"
+description: "Get started with Azure Bicep, Microsoft declarative Infrastructure as Code language that simplifies ARM templates with clean, modular syntax."
 images:
   - "https://images.seifbassem.com/images/Unboxing/Azure-Bicep/banner.jpg"
 date: 2021-02-21 17:08:42 +0200
