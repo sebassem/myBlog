@@ -31,7 +31,7 @@ Instead of treating an MCP server as a passive list of functions, these three ad
 
 Here is what each piece does:
 
-- **Skills over MCP**: Your MCP server can bundle reusable playbooks (`SKILL.md` files and rule docs, similar to the portable skills I maintain in [Agent Artifacts](/blogs/posts/agent-artifacts/)) right next to its tools. The client only sees a short summary of available skills at first, and only downloads the full instructions when a task actually needs them. This lets you centralize the skills needed to interact with the MCP server instead of having skills scattered everywhere, giving teams an authoritative list of skills provided by the MCP server owners.
+- **Skills over MCP**: Your MCP server can bundle reusable playbooks (`SKILL.md` files and rule docs) right next to its tools. The client only sees a short summary of available skills at first, and only downloads the full instructions when a task actually needs them. This lets you centralize the skills needed to interact with the MCP server instead of having skills scattered everywhere, giving teams an authoritative list of skills provided by the MCP server owners.
 - **Tasks**: Slow tools can return a `task_id` immediately and keep running in the background. You can keep chatting, call other tools, or even launch several background jobs at the same time while checking `tasks/get` for status.
 - **Elicitation (Human Sign-Off)**: When a tool hits a high-risk step, it can pause and ask a human for a structured decision (like approve, change the amount, or flag for review) before saving anything.
 
@@ -215,5 +215,3 @@ This new MCP update adds lots of versatile capabilities when building agentic wo
 
 - [Anthropic: Skills over MCP, Tasks, and more](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
 - [FastMCP Documentation](https://gofastmcp.com)
-- [Agent Artifacts: My day-to-day AI Skills, Agents & Plugins](/blogs/posts/agent-artifacts/)
-- [Migrating my AI portfolio website from Azure to Google Cloud Run](/blogs/posts/migrating-ai-portfolio-azure-to-gcp/)
