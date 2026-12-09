@@ -1,15 +1,15 @@
 ---
-title: "Skills over MCP, tasks, and Human Sign-Off on Google Cloud"
-description: "A hands-on walkthrough of Skills over MCP, async MCP Tasks, and Human-in-the-loop with Gemini"
+title: "Skills over MCP, Tasks, and Human Sign-Off on Google Cloud"
+description: "Hands-on guide to Skills over MCP, async MCP Tasks, and Elicitation human sign-off on Google Cloud using Cloud Run, FastMCP, Agent Registry, and Gemini."
 images:
   - "https://images.seifbassem.com/images/Posts/mcp-skills-tasks-gcp/banner.png"
 date: 2026-12-07 10:00:00 +0200
-tags: ["GCP", "AI", "MCP", "Cloud Run", "Agent Registry"]
+tags: ["GCP", "AI", "MCP", "Cloud Run", "Agent Registry", "Gemini Platform", "Skills"]
 categories: ["posts"]
 draft: false
 ---
 
-Anthropic recently released a very cool update to the Model Context Protocol (MCP) ([Skills over MCP, Tasks, and more](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)). It solves three real challenges you hit when running  production, enterprise-wide MCP servers.
+Anthropic recently released a very cool update to the Model Context Protocol (MCP) ([Skills over MCP, Tasks, and more](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)). It solves three real challenges you hit when running production, enterprise-wide MCP servers.
 
 <!--more-->
 
@@ -31,7 +31,7 @@ Instead of treating an MCP server as a passive list of functions, these three ad
 
 Here is what each piece does:
 
-- **Skills over MCP**: Your MCP server can bundle reusable playbooks (`SKILL.md` files and rule docs) right next to its tools. The client only sees a short summary of available skills at first, and only downloads the full instructions when a task actually needs them. This allows to centralize the skills needed to interact with the MCP server instead of having skills scattered everywhere and have an authortative list of skills provided by the MCP server owners.
+- **Skills over MCP**: Your MCP server can bundle reusable playbooks (`SKILL.md` files and rule docs, similar to the portable skills I maintain in [Agent Artifacts](/blogs/posts/agent-artifacts/)) right next to its tools. The client only sees a short summary of available skills at first, and only downloads the full instructions when a task actually needs them. This lets you centralize the skills needed to interact with the MCP server instead of having skills scattered everywhere, giving teams an authoritative list of skills provided by the MCP server owners.
 - **Tasks**: Slow tools can return a `task_id` immediately and keep running in the background. You can keep chatting, call other tools, or even launch several background jobs at the same time while checking `tasks/get` for status.
 - **Elicitation (Human Sign-Off)**: When a tool hits a high-risk step, it can pause and ask a human for a structured decision (like approve, change the amount, or flag for review) before saving anything.
 
@@ -84,7 +84,7 @@ What we will need to deploy for this demo:
 
 ![Screenshot showing open claims CLM-2026-0419 and CLM-2026-0420 linked to POL-8821 in Firestore](https://images.seifbassem.com/images/Posts/mcp-skills-tasks-gcp/03.png)
 
-> **NOTE:** When you create a private skill in Agent Registry, it automatically prefixes the resource ID with `private-` (e.g., `private-car-claim-review`) and runs an async security scan (~60–90 seconds in my test run) before the revision becomes active and downloadable.
+> **NOTE:** When you create a private skill in Agent Registry, it automatically prefixes the resource ID with `private-` (e.g., `private-car-claim-review`) and runs an async security scan (~60-90 seconds in my test run) before the revision becomes active and downloadable.
 
 ![Screenshot showing Agent Registry skill details for Home Claim Review with private- URN prefix, Enforce and block security scanning mode, and no issues found](https://images.seifbassem.com/images/Posts/mcp-skills-tasks-gcp/04.png)
 
@@ -195,13 +195,13 @@ Look closely at what the agent did on its own:
 
 1. It called `list_skills` (pulled from Agent Registry) and loaded **only** `car-claim-review/SKILL.md`, skipping `home-claim-review`.
 2. It launched `investigate_claim` as a background MCP Task, and **while that task was running**, it fetched `POL-8821` from Firestore and read both `fraud-rules.md` and `payout-rules.md`.
-3. When it called `save_claim_decision`, the server paused via **Elicitation**, and started ask me to review, specify the payout amount, add a note, and saved my overridden decision to Firestore.
+3. When it called `save_claim_decision`, the server paused via **Elicitation**, asked me to review, specify the payout amount, and add a note, and then saved my overridden decision to Firestore.
 
 ---
 
 ## Trade-offs & Things I Ran Into
 
-A couple of gotchas I faced will testing this:
+A couple of gotchas I faced while testing this:
 
 - **Listing skills overload**: Agent Registry's `ListSkills` returns 200+ Google-managed catalog skills alongside your private skills. On my first deploy, looping over all of them timed out Cloud Run's startup probe. Passing explicit `AGENT_REGISTRY_SKILLS=private-car-claim-review;private-home-claim-review` fixed it and keeps startup under 2 seconds.
 - **Match folder names to `SKILL.md` frontmatter**: When I uploaded the `car-claim-review` skill, Agent Registry automatically saves it under the ID `private-car-claim-review`. However, FastMCP requires the folder name to match name: `car-claim-review` inside `SKILL.md` (otherwise startup fails). Extracting the ZIP into `/tmp/.../car-claim-review/` instead of `/tmp/.../private-car-claim-review/` fixes it.
@@ -211,7 +211,9 @@ A couple of gotchas I faced will testing this:
 
 ## Conclusion & Resources
 
-This new MCP update adds lots of versatile capabilities when building agentic workflows in the enterprise, it's not always applicable to every MCP scenario but it definetly fits lots of existing ones and simplifies lots of the building blocks.
+This new MCP update adds lots of versatile capabilities when building agentic workflows in the enterprise. It's not always applicable to every MCP scenario, but it definitely fits many existing ones and simplifies several of the core building blocks.
 
 - [Anthropic: Skills over MCP, Tasks, and more](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)
 - [FastMCP Documentation](https://gofastmcp.com)
+- [Agent Artifacts: My day-to-day AI Skills, Agents & Plugins](/blogs/posts/agent-artifacts/)
+- [Migrating my AI portfolio website from Azure to Google Cloud Run](/blogs/posts/migrating-ai-portfolio-azure-to-gcp/)
