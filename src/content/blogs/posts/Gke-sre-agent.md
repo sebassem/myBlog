@@ -39,8 +39,6 @@ Before diving into code, let's look at the high-level Google Cloud architecture 
 
 ![High-level Google Cloud architecture for a production-safe SRE agent](https://images.seifbassem.com/images/Posts/gke-sre-agent/gcp-reference-architecture.png)
 
-> **NOTE:** The reference topology above also includes **Policy Controller** for admission-time manifest guardrails on GKE. You can add it as an extra cluster-side safety net alongside `kubeconform` in CI.
-
 Why split the workflow across so many components instead of running one agent inside the cluster? Because each boundary removes a specific failure mode:
 
 | Layer | Technology | Engineering Problem Solved | Why Use It Here |
