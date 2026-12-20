@@ -1,5 +1,5 @@
 ---
-title: "Production-Safe GKE SRE Agent on GCP with Antigravity SDK"
+title: "Building a GKE SRE Agent on GCP with Antigravity SDK"
 description: "Build a production-safe GKE SRE agent using ADK, Antigravity SDK and GCP MCP servers."
 images:
   - "https://images.seifbassem.com/images/Posts/gke-sre-agent/banner.png"
