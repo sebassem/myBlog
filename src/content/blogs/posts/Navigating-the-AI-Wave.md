@@ -301,4 +301,4 @@ The wave is already here. Our job is not to fight it or drown in it, but to lear
 10. **Gabrielle Adams et al. (Nature, 2021)** — [People Systematically Overlook Subtractive Changes](https://doi.org/10.1038/s41586-021-03380-y)
 11. **Personal Workflow Example** — [think-with-me Agent Skill (GitHub)](https://github.com/sebassem/agent-artifacts/tree/main/skills/think-with-me)
 12. **Hamsa Bastani et al. (PNAS, 2025)** — [Generative AI Without Guardrails Can Harm Learning](https://doi.org/10.1073/pnas.2422633122)
-13. Hacker News Discussion — [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+13. **Hacker News Discussion** — [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
