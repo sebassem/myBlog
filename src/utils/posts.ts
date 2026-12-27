@@ -91,8 +91,10 @@ export function formatDate(date: Date): string {
   }).format(date);
 }
 
+const includeDrafts = process.env.INCLUDE_DRAFTS === 'true';
+
 export async function getPublishedPosts(): Promise<BlogPost[]> {
-  const posts = await getCollection('blogs', ({ data }) => !data.draft);
+  const posts = await getCollection('blogs', ({ data }) => includeDrafts || !data.draft);
   return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
