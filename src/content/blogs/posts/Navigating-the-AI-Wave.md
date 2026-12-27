@@ -135,7 +135,7 @@ I love how David Heinemeier Hansson (a well-known software creator and entrepren
 Notice he is not saying the profession is dead. He is saying that doing the manual legwork by hand is no longer the job. In fact, when AI takes over the execution, the foundations and core principles of your profession become **even more** critical, because they are the only way you can steer the tool, judge the output, and own what gets built.
 
 <figure class="video_container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TwvBUFUpyeE?start=13" title="David Heinemeier Hansson - Hand Coding Is Over (starting at 0:13)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mVVwV1Hbn6k" title="David Heinemeier Hansson - We're Done Writing Code by Hand (Rails World 2026)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </figure>
 
 ### Time to Rethink the Difference Between Your Tasks and Your Job
@@ -295,7 +295,7 @@ The wave is already here. Our job is not to fight it or drown in it, but to lear
 4. **Steven Shaw and Gideon Nave (Wharton)** — [Thinking—Fast, Slow, and Artificial](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646)
 5. **Mrinank Sharma et al. (2023)** — [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548)
 6. **BetterUp Labs and Stanford Social Media Lab (Harvard Business Review, 2025)** — [AI-Generated "Workslop" Is Destroying Productivity](https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity) and [BetterUp Labs Workslop Report](https://www.betterup.com/workslop)
-7. **David Heinemeier Hansson (DHH)** — [Hand Coding Is Over (Clip starting at 0:13)](https://www.youtube.com/watch?v=TwvBUFUpyeE&t=13s)
+7. **David Heinemeier Hansson (DHH)** — [We're Done Writing Code by Hand (Rails World 2026)](https://www.youtube.com/watch?v=mVVwV1Hbn6k)
 8. **Leonid Rozenblit and Frank Keil (2002)** — [The Misunderstood Limits of Folk Science: An Illusion of Explanatory Depth](https://doi.org/10.1207/s15516709cog2605_1)
 9. **Gary Klein (Harvard Business Review, 2007)** — [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)
 10. **Gabrielle Adams et al. (Nature, 2021)** — [People Systematically Overlook Subtractive Changes](https://doi.org/10.1038/s41586-021-03380-y)
