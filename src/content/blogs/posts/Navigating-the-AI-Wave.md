@@ -6,7 +6,7 @@ images:
 date: 2026-12-26 09:00:00 +0200
 tags: ["AI", "Careers", "Productivity", "Personal"]
 categories: ["posts"]
-draft: false
+draft: true
 ---
 
 > **Note:** Everything in this article is my personal perspective and does not represent any of my current or previous employers. AI helped me research, draft, and sharpen this guide. The opinions are mine, and no human sentences were harmed during the making of this article 🙂
