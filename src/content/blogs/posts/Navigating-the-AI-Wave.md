@@ -3,7 +3,7 @@ title: "Making Sense of the AI Era (and How to Navigate It)"
 description: "A practical guide to why AI is a real paradigm shift, how default AI habits weaken our thinking, what resiliency and taste actually mean, and concrete workflows to use AI as an amplifier."
 images:
   - "https://images.seifbassem.com/images/Posts/Navigating-the-AI-Wave/hero-banner.png"
-date: 2027-01-05 09:00:00 +0200
+date: 2026-12-26 09:00:00 +0200
 tags: ["AI", "Careers", "Productivity", "Personal"]
 categories: ["posts"]
 draft: true
