@@ -13,7 +13,7 @@ draft: true
 
 ## Intro
 
-Over the last 2 to 3 years, conversations about AI have expanded well beyond tech circles. Alongside the amazement, there is a growing sense of fear and confusion. Credible voices across news and social media warn about vanishing careers, eroding cognitive skills, and an uncertain future for our children. Schools and universities are struggling to draw boundaries around AI use, while parents worry their kids are taking shortcuts that could cost them the foundational skills they need to thrive.
+Over the last 2 to 3 years, conversations about Generative AI have expanded well beyond tech circles. Alongside the amazement, there is a growing sense of fear and confusion. Credible voices across news and social media warn about vanishing careers, eroding cognitive skills, and an uncertain future for our children. Schools and universities are struggling to draw boundaries around AI use, while parents worry their kids are taking shortcuts that could cost them the foundational skills they need to thrive.
 
 <!--more-->
 
@@ -33,7 +33,7 @@ Why is AI getting so much attention compared to every other tech trend we have s
 
 For decades, technology only worked when you gave it exact instructions. Search engines needed the right keywords, forms needed the exact format, and tools only did the narrow job they were built for. If your problem was messy, half-formed, or needed judgment, technology could not help you much.
 
-AI changes that completely. For the first time, we have a tool that works with everyday human language, ambiguity, and context. You can hand it 50 pages of messy notes, ask it to explain a complex topic in plain English, talk through a tough decision, or turn a rough idea into a first draft in minutes. Yes, there is plenty of hype right now, and some of it will inevitably fade. Zoom out 5 to 10 years, though, and the direction is clear: AI is here to stay and it will sit inside almost every profession and might replace a big chunk of its tasks, replace it entirely or re-shape it.
+Generate AI changes that completely. For the first time, we have a tool that works with everyday human language, ambiguity, and context. You can hand it 50 pages of messy notes, ask it to explain a complex topic in plain English, talk through a tough decision, or turn a rough idea into a first draft in minutes. Yes, there is plenty of hype right now, and some of it will inevitably fade. Zoom out 5 to 10 years, though, and the direction is clear: AI is here to stay and it will sit inside almost every profession and might replace a big chunk of its tasks, replace it entirely or re-shape it.
 
 That shift is already changing the everyday dynamics of work in four big ways:
 
@@ -302,3 +302,4 @@ The wave is already here. Our job is not to fight it or drown in it, but to lear
 11. **Personal Workflow Example** — [think-with-me Agent Skill (GitHub)](https://github.com/sebassem/agent-artifacts/tree/main/skills/think-with-me)
 12. **Hamsa Bastani et al. (PNAS, 2025)** — [Generative AI Without Guardrails Can Harm Learning](https://doi.org/10.1073/pnas.2422633122)
 13. **Hacker News Discussion** — [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+14. **PsykoBabble substack** - [From AI Operator to AI Architect: Critical Thinking and AI](https://psykobabble.substack.com/p/from-ai-operator-to-ai-architect) 
