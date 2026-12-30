@@ -1,6 +1,6 @@
 ---
 title: "Making Sense of the AI Era (and How to Navigate It)"
-description: "A practical guide to why AI is a real paradigm shift, how default AI habits weaken our thinking, what resiliency and taste actually mean, and concrete workflows to use AI as an amplifier."
+description: "A practical guide to navigating the AI era: avoiding cognitive offloading and AI slop, building resiliency and taste, and using AI to sharpen your thinking."
 images:
   - "https://images.seifbassem.com/images/Posts/Navigating-the-AI-Wave/hero-banner.png"
 date: 2026-12-26 09:00:00 +0200
@@ -21,7 +21,7 @@ Because I work in tech at the frontier of AI, friends, family, and people I meet
 
 Working with AI every day genuinely inspires me, yet I spend a lot of time asking hard questions. How do I future-proof my career and seize the current opportunity without losing my sense of purpose? How do I keep learning instead of letting AI do everything for me? How do I rethink what used to matter that no longer does, without clinging to old habits or letting ego get in the way?
 
-I am also very concerned about what AI is doing to our cognitive abilities. Learning and practicing brain-stimulating skills like programming shaped the problem-solving and critical-thinking muscles that carried me through every stage of my career. Yet here is the funny (and slightly unsettling) reality: just 4 to 5 years ago, those of us in tech did everything without AI models. Today, when model quota runs out, many of us stall on the simplest tasks. If it affects experienced practitioners this quickly, what does it mean for our children and early-in-career?
+I am also very concerned about what AI is doing to our cognitive abilities. Learning and practicing brain-stimulating skills like programming shaped the problem-solving and critical-thinking muscles that carried me through every stage of my career. Yet here is the funny (and slightly unsettling) reality: just 4 to 5 years ago, those of us in tech did everything without AI models. Today, when model quota runs out, many of us stall on the simplest tasks. If it affects experienced practitioners this quickly, what does it mean for our children and early-in-career professionals?
 
 Those questions pushed me to reflect, talk to others, research, experiment with my own workflows, and put my thoughts in one place. In this guide, I will walk through why AI is a real paradigm shift, how it affects our brains, how to avoid the trap of fast "AI slop," what buzzwords we hear from AI leaders like resiliency and taste really mean in an AI-native world, and the practical workflows (and intentional boundaries) that can help us use AI to sharpen our thinking instead of replacing it.
 
@@ -33,7 +33,7 @@ Why is AI getting so much attention compared to every other tech trend we have s
 
 For decades, technology only worked when you gave it exact instructions. Search engines needed the right keywords, forms needed the exact format, and tools only did the narrow job they were built for. If your problem was messy, half-formed, or needed judgment, technology could not help you much.
 
-Generate AI changes that completely. For the first time, we have a tool that works with everyday human language, ambiguity, and context. You can hand it 50 pages of messy notes, ask it to explain a complex topic in plain English, talk through a tough decision, or turn a rough idea into a first draft in minutes. Yes, there is plenty of hype right now, and some of it will inevitably fade. Zoom out 5 to 10 years, though, and the direction is clear: AI is here to stay and it will sit inside almost every profession and might replace a big chunk of its tasks, replace it entirely or re-shape it.
+Generative AI changes that completely. For the first time, we have a tool that works with everyday human language, ambiguity, and context. You can hand it 50 pages of messy notes, ask it to explain a complex topic in plain English, talk through a tough decision, or turn a rough idea into a first draft in minutes. Yes, there is plenty of hype right now, and some of it will inevitably fade. Zoom out 5 to 10 years, though, and the direction is clear: AI is here to stay and it will sit inside almost every profession and might replace a big chunk of its tasks, replace it entirely or re-shape it.
 
 That shift is already changing the everyday dynamics of work in four big ways:
 
@@ -44,7 +44,7 @@ That shift is already changing the everyday dynamics of work in four big ways:
 
 #### So why can nobody afford to sit this wave out?
 
-As I said earlier, AI is here to stay and it's the current reality regardless if we think there is a lot of hype. This means everyone needs to seize the opportunity and ride the wave not to be left behind. One way I have been thinking about this is as follows:
+As I said earlier, AI is here to stay and it's the current reality regardless of whether we think there is a lot of hype. This means everyone needs to seize the opportunity and ride the wave so we are not left behind. One way I have been thinking about this is as follows:
 
 If you have watched any recent Marvel movie, you already know the Multiverse: parallel universes where another version of you exists with a different job, personality, and values.
 
@@ -127,7 +127,7 @@ Ask the leaders and CEOs of today's AI companies what young people should learn,
 
 To me, resiliency today is the ability to willingly, intentionally, and with ego aside let go of a skill you spent years learning, practicing, and even mastering. Sometimes you swap it for a different skill, and sometimes you practice the same skill in a new way. Then you do it again, and again as necessary to stay relevant. Let's look at two examples.
 
-- **Software Engineering:** Imagine an engineer who spent ten years mastering a programming language, learning frameworks, and taking real pride in hand-crafting every line of code. With AI, generating clean code and working software is no longer a scarce skill. Resiliency here means putting ego aside, letting go of the identity *"my value is writing every line myself,"* and shifting your energy into framing the right problem, designing the system, reviewing trade-offs, and catching subtle edge cases and making sure the AI builds the right software, knowing you may have to adapt your workflow all over again six months from now.
+- **Software Engineering:** Imagine an engineer who spent ten years mastering a programming language, learning frameworks, and taking real pride in hand-crafting every line of code. With AI, generating clean code and working software is no longer a scarce skill. Resiliency here means putting ego aside, letting go of the identity *"my value is writing every line myself,"* and shifting your energy into framing the right problem, designing the system, reviewing trade-offs, catching subtle edge cases, and making sure the AI builds the right software, knowing you may have to adapt your workflow all over again six months from now.
 - **Law:** Now imagine a lawyer who went to law school and spent years of practice mastering how to go through 100-page contracts, research past cases, and draft standard agreements from scratch. AI can now do that first pass in minutes. A resilient lawyer does not cling to being the fastest person at manual document review. Instead, they let go of that old measure of value and double down on what actually matters to the client: negotiation strategy, spotting subtle business risk, asking the right questions, and verifying the gray areas the AI cannot own.
 
 I love how David Heinemeier Hansson (a well-known software creator and entrepreneur) captured this exact mindset: after spending a quarter of a century hand-crafting code and loving every moment of it, he said we should look back on that era *"not with regret, but with joy of what was, and accept that it is over."* On the other side of letting go, he added, is an exciting, energized new chapter as a **"professional maker of things."**
@@ -164,7 +164,7 @@ Past waves of technology eventually created new kinds of work. The hard part is 
 I cannot promise that everyone lands safely. What you can do is act while you still have a paycheck and some choice:
 
 - **Audit your own tasks:** Look back at your last five workdays and highlight every task AI can already do 80% of today. That gives you an honest read on your exposure instead of guessing from headlines.
-- **Move toward the messy, human-facing work:** This is the part of your job that most likely AI won’t replace anytime soon.
+- **Move toward the messy, human-facing work:** This is the part of your job that AI is least likely to replace anytime soon.
 - **Become the person who runs the new workflow:** Every team adopting AI needs someone who knows the old process inside out and knows how to steer and tune the AI's output. Be that person.
 
 #### One Practical Habit: Recalibrate Every Quarter
@@ -186,7 +186,7 @@ Right alongside resiliency, **taste** is probably the second most overused buzzw
 
 To understand taste, it helps to look at what AI is great at and where it still falls short.
 
-Today's AI models are like a straight-A graduate who aced every exam. Give them a clear, black-and-white problem, and they will produce a polished, technically solid answer in seconds. What they still lack is **empathy** and a real feel for the human on the other end. The real world is full of unspoken context, cues and trade-offs where checking every box on paper still produces something clunky, generic, or exhausting to read.
+Today's AI models are like a straight-A graduate who aced every exam. Give them a clear, black-and-white problem, and they will produce a polished, technically solid answer in seconds. What they still lack is **empathy** and a real feel for the human on the other end. The real world is full of unspoken context, cues, and trade-offs where checking every box on paper still produces something clunky, generic, or exhausting to read.
 
 That gap is exactly where **taste** lives. In everyday work, taste comes down to three practical things:
 
@@ -243,7 +243,7 @@ One last guardrail before you ship or share important work: run a quick **justif
 
 Relying on willpower to remember good prompts every single day does not scale. The people getting the most out of AI treat their setup like a real craft and invest time upfront so good habits happen automatically.
 
-- **Build reusable workflows and skills:** Instead of retyping the same instructions every time, turn your best guardrails into saved prompts, custom instructions, or reusable agent skills (saved instruction sets for your AI). For example, I built a personal sparring skill (think-with-me) that forces AI to ask me one simple question at a time, challenge my assumptions, and avoid handing me conclusions before I have thought them through. If you ask "I got a new job offer with higher pay, should I take it?", instead of spitting out a generic pros-and-cons list, it pushes back with one focused question: "Before we weigh it, what is the one thing you are hoping this move fixes that your current role cannot?" It then keeps track of your reasoning until you reach your own call.
+- **Build reusable workflows and skills:** Instead of retyping the same instructions every time, turn your best guardrails into saved prompts, custom instructions, or reusable agent skills (saved instruction sets for your AI). For example, I built a personal sparring skill ([`think-with-me`](https://github.com/sebassem/agent-artifacts/tree/main/skills/think-with-me)) that forces AI to ask me one simple question at a time, challenge my assumptions, and avoid handing me conclusions before I have thought them through. If you ask "I got a new job offer with higher pay, should I take it?", instead of spitting out a generic pros-and-cons list, it pushes back with one focused question: "Before we weigh it, what is the one thing you are hoping this move fixes that your current role cannot?" It then keeps track of your reasoning until you reach your own call.
 - **Learn to be a good delegator:** As we touched on earlier, AI is forcing all of us to become managers overnight, and good delegation is a learned skill. Micromanaging every single word wastes the leverage AI gives you, and delegating blindly creates slop. Decide how closely to review any AI output using three quick checks:
     - **Clarity:** How clear and specific was your brief going in?
     - **Verifiability:** Can you objectively check or test the result?
@@ -289,17 +289,17 @@ The wave is already here. Our job is not to fight it or drown in it, but to lear
 
 ## References & Further Watching
 
-1. **Jeffrey Snover** — [Navigating the AI Revolution (PSConfEU 2026)](https://www.youtube.com/watch?v=_GWo9drWx5s)
-2. **Mitchell Hashimoto** — [How To Be A Great Engineer In The AI Era (The Peterman Pod, E079)](https://www.developing.dev/p/e079-mitchell-hashimoto)
-3. **Daniel Kahneman** — *Thinking, Fast and Slow*
-4. **Steven Shaw and Gideon Nave (Wharton)** — [Thinking—Fast, Slow, and Artificial](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646)
-5. **Mrinank Sharma et al. (2023)** — [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548)
-6. **BetterUp Labs and Stanford Social Media Lab (Harvard Business Review, 2025)** — [AI-Generated "Workslop" Is Destroying Productivity](https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity) and [BetterUp Labs Workslop Report](https://www.betterup.com/workslop)
-7. **David Heinemeier Hansson (DHH)** — [We're Done Writing Code by Hand (Rails World 2026)](https://www.youtube.com/watch?v=mVVwV1Hbn6k)
-8. **Leonid Rozenblit and Frank Keil (2002)** — [The Misunderstood Limits of Folk Science: An Illusion of Explanatory Depth](https://doi.org/10.1207/s15516709cog2605_1)
-9. **Gary Klein (Harvard Business Review, 2007)** — [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)
-10. **Gabrielle Adams et al. (Nature, 2021)** — [People Systematically Overlook Subtractive Changes](https://doi.org/10.1038/s41586-021-03380-y)
-11. **Personal Workflow Example** — [think-with-me Agent Skill (GitHub)](https://github.com/sebassem/agent-artifacts/tree/main/skills/think-with-me)
-12. **Hamsa Bastani et al. (PNAS, 2025)** — [Generative AI Without Guardrails Can Harm Learning](https://doi.org/10.1073/pnas.2422633122)
-13. **Hacker News Discussion** — [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
-14. **PsykoBabble substack** - [From AI Operator to AI Architect: Critical Thinking and AI](https://psykobabble.substack.com/p/from-ai-operator-to-ai-architect) 
+1. **Jeffrey Snover** - [Navigating the AI Revolution (PSConfEU 2026)](https://www.youtube.com/watch?v=_GWo9drWx5s)
+2. **Mitchell Hashimoto** - [How To Be A Great Engineer In The AI Era (The Peterman Pod, E079)](https://www.developing.dev/p/e079-mitchell-hashimoto)
+3. **Daniel Kahneman** - *Thinking, Fast and Slow*
+4. **Steven Shaw and Gideon Nave (Wharton)** - [Thinking: Fast, Slow, and Artificial](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646)
+5. **Mrinank Sharma et al. (2023)** - [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548)
+6. **BetterUp Labs and Stanford Social Media Lab (Harvard Business Review, 2025)** - [AI-Generated "Workslop" Is Destroying Productivity](https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity) and [BetterUp Labs Workslop Report](https://www.betterup.com/workslop)
+7. **David Heinemeier Hansson (DHH)** - [We're Done Writing Code by Hand (Rails World 2026)](https://www.youtube.com/watch?v=mVVwV1Hbn6k)
+8. **Leonid Rozenblit and Frank Keil (2002)** - [The Misunderstood Limits of Folk Science: An Illusion of Explanatory Depth](https://doi.org/10.1207/s15516709cog2605_1)
+9. **Gary Klein (Harvard Business Review, 2007)** - [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)
+10. **Gabrielle Adams et al. (Nature, 2021)** - [People Systematically Overlook Subtractive Changes](https://doi.org/10.1038/s41586-021-03380-y)
+11. **Personal Workflow Example** - [think-with-me Agent Skill (GitHub)](https://github.com/sebassem/agent-artifacts/tree/main/skills/think-with-me)
+12. **Hamsa Bastani et al. (PNAS, 2025)** - [Generative AI Without Guardrails Can Harm Learning](https://doi.org/10.1073/pnas.2422633122)
+13. **Hacker News Discussion** - [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+14. **PsykoBabble Substack** - [From AI Operator to AI Architect: Critical Thinking and AI](https://psykobabble.substack.com/p/from-ai-operator-to-ai-architect)
